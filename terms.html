@@ -28,8 +28,7 @@ li{margin-bottom:6px}
 .btn{display:inline-block;background:#0B6B4B;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:18px;padding:14px 30px;border-radius:999px;margin-top:12px}
 .btn:hover{color:#FFFFFF;background:#084F38}
 footer{background:#0E2A21;color:#C6DDD1;font-size:15px}
-footer div{max-width:1160px;margin:0 auto;padding:28px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
-footer a{color:#C6DDD1}
+.foot-link:hover{color:#FFFFFF !important;text-decoration:underline !important}
 </style>
 </head>
 <body>
@@ -75,11 +74,40 @@ footer a{color:#C6DDD1}
 <h2>Contact</h2>
 <p>Questions about these terms can be sent to <a href="mailto:info@zenclearbookkeeping.com">info@zenclearbookkeeping.com</a>.</p>
 </main>
-<footer><div>
+<footer style="background: #0E2A21">
+<div style="max-width: 1160px; margin: 0 auto; padding: 56px 24px 28px; display: flex; flex-direction: column; gap: 40px; font-size: 15px; color: #C6DDD1; text-align: left">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 36px 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700; color: #F5F7F4">Zen<span style="color: #FFD466">Clear</span></span>
 <span>Clear books. Peace of mind.</span>
-<span><a href="tel:+13478065604">(347) 806-5604</a> · <a href="mailto:info@zenclearbookkeeping.com">info@zenclearbookkeeping.com</a></span>
-<span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></span>
-<span>© 2026 ZenClear Bookkeeping. All rights reserved.</span>
-</div></footer>
+</div>
+<nav aria-label="Services" style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #F5F7F4">Services</p>
+<a href="/#services" class="foot-link" style="color: #C6DDD1; text-decoration: none">Monthly bookkeeping</a>
+<a href="/#services" class="foot-link" style="color: #C6DDD1; text-decoration: none">Catch-up and cleanup</a>
+<a href="/#services" class="foot-link" style="color: #C6DDD1; text-decoration: none">1099 filing</a>
+<a href="/#services" class="foot-link" style="color: #C6DDD1; text-decoration: none">QuickBooks setup</a>
+<a href="/#services" class="foot-link" style="color: #C6DDD1; text-decoration: none">Tax preparation</a>
+</nav>
+<nav aria-label="Company" style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #F5F7F4">Company</p>
+<a href="/#pricing" class="foot-link" style="color: #C6DDD1; text-decoration: none">Pricing</a>
+<a href="/#why" class="foot-link" style="color: #C6DDD1; text-decoration: none">Why ZenClear</a>
+<a href="/#how" class="foot-link" style="color: #C6DDD1; text-decoration: none">How it works</a>
+<a href="/#faq" class="foot-link" style="color: #C6DDD1; text-decoration: none">FAQ</a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #F5F7F4">Contact</p>
+<a href="tel:+13478065604" class="foot-link" style="color: #C6DDD1; text-decoration: none">(347) 806-5604</a>
+<a href="mailto:info@zenclearbookkeeping.com" class="foot-link" style="color: #C6DDD1; text-decoration: none">info@zenclearbookkeeping.com</a>
+<a href="/#contact" class="foot-link" style="color: #C6DDD1; text-decoration: none">Get started</a>
+</div>
+</div>
+<div style="border-top: 1px solid #2B4A3E; padding-top: 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: 14px">
+<span style="text-wrap: balance">© 2026 ZenClear Bookkeeping. All rights reserved.</span>
+<span><a href="privacy.html" class="foot-link" style="color: #C6DDD1; text-decoration: none">Privacy Policy</a> · <a href="terms.html" class="foot-link" style="color: #C6DDD1; text-decoration: none">Terms of Service</a></span>
+</div>
+</div>
+</footer>
 </body>
 </html>
