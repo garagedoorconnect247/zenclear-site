@@ -81,19 +81,20 @@ html,body{overflow-x:clip}
 <p style="margin: 0; font-size: 16px; color: #3D4F47">Prefer to talk? Call <a class="tel" href="tel:+13478065604" style="font-weight: 600; color: #0B6B4B; text-decoration: none; white-space: nowrap">(347) 806-5604</a></p>
 </div>
 
-<div style="position: relative; display: flex; flex-direction: column; gap: 12px; padding: 18px 0">
-<span aria-hidden="true" style="position: absolute; top: 0; right: -14px; width: 150px; height: 150px; border-radius: 50%; background: #FFD466"></span>
-<span aria-hidden="true" style="position: absolute; bottom: 0; left: -14px; width: 190px; height: 130px; border-radius: 28px; background: #BFE0CE"></span>
+<div style="position: relative; display: flex; flex-direction: column; gap: 12px; padding: 44px 0 52px">
+<span aria-hidden="true" style="position: absolute; top: 70px; right: -16px; width: 150px; height: 150px; border-radius: 50%; background: #FFD466"></span>
+<span aria-hidden="true" style="position: absolute; bottom: 90px; left: -16px; width: 190px; height: 130px; border-radius: 28px; background: #BFE0CE"></span>
 <div style="position: relative; background: #FFFFFF; border: 1px solid #DDE5DF; border-radius: 20px; padding: 28px; box-shadow: 0 24px 60px rgba(16, 35, 28, 0.12); display: flex; flex-direction: column; gap: 22px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
 <span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 21px; font-weight: 600">Your financials</span>
 <span style="background: #F5F7F4; border: 1px solid #DDE5DF; color: #10231C; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px">Last 12 months</span>
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px">
-<span style="font-weight: 600; font-size: 16px">Net profit</span>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px"><div style="background: #F5F7F4; border-radius: 12px; padding: 12px 10px 13px; display: flex; flex-direction: column; gap: 4px; min-width: 0"><span style="font-size: 12.5px; color: #3D4F47">Income</span><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: clamp(14.5px, 4.3vw, 19px); font-weight: 600; color: #10231C; letter-spacing: -0.01em">$48,200</span></div><div style="background: #F5F7F4; border-radius: 12px; padding: 12px 10px 13px; display: flex; flex-direction: column; gap: 4px; min-width: 0"><span style="font-size: 12.5px; color: #3D4F47">Expenses</span><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: clamp(14.5px, 4.3vw, 19px); font-weight: 600; color: #10231C; letter-spacing: -0.01em">$31,750</span></div><div style="background: #E3F4EA; border-radius: 12px; padding: 12px 10px 13px; display: flex; flex-direction: column; gap: 4px; min-width: 0"><span style="font-size: 12.5px; color: #3D4F47">Net&nbsp;profit</span><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: clamp(14.5px, 4.3vw, 19px); font-weight: 600; color: #0A5A3F; letter-spacing: -0.01em">$16,450</span></div></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
+<span style="font-weight: 600; font-size: 15px">October</span>
 <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: #3D4F47"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 3px; background: #0B6B4B"></span>Income</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 3px; background: #DDE5DF"></span>Expenses</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 999px; background: #10231C"></span>Net profit</span></div>
 </div>
-<svg viewBox="0 0 500 260" role="img" aria-label="Example chart of income, expenses and net profit for the last 12 months. October: income $48,200, expenses $31,750, net profit $16,450." style="width: 100%; height: auto; display: block">
+<svg viewBox="0 62 500 198" role="img" aria-label="Example chart of income, expenses and net profit for the last 12 months. October: income $48,200, expenses $31,750, net profit $16,450." style="width: 100%; height: auto; display: block">
 <line x1="44" y1="90" x2="496" y2="90" stroke="#E6ECE8" stroke-width="1"></line>
 <text x="36" y="94" text-anchor="end" font-size="11" fill="#4A5B54" font-family="Inter, system-ui, sans-serif">$40k</text>
 <line x1="44" y1="130" x2="496" y2="130" stroke="#E6ECE8" stroke-width="1"></line>
@@ -151,22 +152,20 @@ html,body{overflow-x:clip}
 <circle cx="404" cy="144" r="3.5" fill="#FFFFFF" stroke="#10231C" stroke-width="2"></circle>
 <circle cx="442" cy="140" r="3.5" fill="#FFFFFF" stroke="#10231C" stroke-width="2"></circle>
 <circle cx="480" cy="137.1" r="3.5" fill="#FFFFFF" stroke="#10231C" stroke-width="2"></circle>
-<rect x="57" y="5" width="184" height="88" rx="10" fill="#10231C" opacity="0.10"></rect>
-<rect x="54" y="2" width="184" height="88" rx="10" fill="#FFFFFF" stroke="#DDE5DF"></rect>
-<text x="66" y="22" font-size="13" font-weight="600" fill="#10231C" font-family="'Space Grotesk', system-ui, sans-serif">October</text>
-<text x="66" y="41" font-size="11.5" fill="#3D4F47" font-family="Inter, system-ui, sans-serif">Income</text>
-<text x="226" y="41" text-anchor="end" font-size="11.5" fill="#10231C" font-family="Inter, system-ui, sans-serif">$48,200</text>
-<text x="66" y="57" font-size="11.5" fill="#3D4F47" font-family="Inter, system-ui, sans-serif">Expenses</text>
-<text x="226" y="57" text-anchor="end" font-size="11.5" fill="#10231C" font-family="Inter, system-ui, sans-serif">$31,750</text>
-<line x1="66" y1="65" x2="226" y2="65" stroke="#DDE5DF"></line>
-<text x="66" y="81" font-size="11.5" font-weight="600" fill="#10231C" font-family="Inter, system-ui, sans-serif">Net profit</text>
-<text x="226" y="81" text-anchor="end" font-size="11.5" font-weight="600" fill="#0A5A3F" font-family="Inter, system-ui, sans-serif">$16,450</text>
 </svg>
 <div style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #DDE5DF; padding-top: 18px">
 <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px"><span>Business checking</span><span style="color: #0A5A3F; font-weight: 600">Reconciled</span></div>
 <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px"><span>Credit card</span><span style="color: #0A5A3F; font-weight: 600">Reconciled</span></div>
 <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px"><span>Transactions to review</span><span style="font-weight: 600">0</span></div>
 </div>
+</div>
+<div style="position: absolute; top: 44px; transform: translateY(-64%); right: -10px; background: #0E2A21; color: #FFFFFF; border-radius: 14px; padding: 12px 16px; box-shadow: 0 14px 34px rgba(16, 35, 28, 0.22); display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="flex: none; width: 30px; height: 30px; border-radius: 50%; background: #FFD466; display: inline-flex; align-items: center; justify-content: center"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#10231C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 14.5px; white-space: nowrap">October books closed</span><span style="font-size: 12.5px; color: #B9D3C6; white-space: nowrap">Reports sent Nov&nbsp;12</span></span>
+</div>
+<div style="position: absolute; bottom: 52px; transform: translateY(66%); left: -10px; background: #FFFFFF; border: 1px solid #DDE5DF; border-radius: 14px; padding: 12px 16px; box-shadow: 0 14px 34px rgba(16, 35, 28, 0.16); display: flex; align-items: center; gap: 14px">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12.5px; color: #3D4F47; white-space: nowrap">Cash in bank</span><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 19px; font-weight: 600; white-space: nowrap">$84,300</span></span>
+<svg aria-hidden="true" viewBox="0 0 84 34" width="84" height="34"><path d="M2 26 L14 22 L26 24 L38 16 L50 18 L62 10 L82 5 L82 34 L2 34 Z" fill="#E3F4EA"></path><polyline points="2,26 14,22 26,24 38,16 50,18 62,10 82,5" fill="none" stroke="#0B6B4B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></polyline></svg>
 </div>
 
 </div>
